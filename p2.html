@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>convert a Javascript object to json srting, and send to server</h2>
+        <p id="result"></p>
+        <script>
+            var sdoo={name:"Hamza sarmad", age:10,grade:7};
+
+            var myjson=JSON.stringify(sdoo);
+
+            var chronology=JSON.parse(myjson);
+
+            document.getElementById("result").innerHTML=chronology.name;
+        </script>
+    </body>
+</html>
